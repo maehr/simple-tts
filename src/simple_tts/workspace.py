@@ -2,7 +2,7 @@
 
 import os
 import shutil
-from collections.abc import Iterator
+from collections.abc import Generator
 from contextlib import contextmanager
 from pathlib import Path
 from uuid import uuid4
@@ -26,7 +26,7 @@ class Workspace:
         return resolved
 
     @contextmanager
-    def directory(self, path: Path, *, create: bool = False) -> Iterator[int]:
+    def directory(self, path: Path, *, create: bool = False) -> Generator[int]:
         """Open each directory without following replacement symlinks."""
         relative = path.relative_to(self.path)
         flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW

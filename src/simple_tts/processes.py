@@ -1,7 +1,7 @@
 """Run external tools with cooperative cancellation in conversion workers."""
 
 import subprocess
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Generator
 from contextlib import contextmanager
 from contextvars import ContextVar
 
@@ -16,7 +16,7 @@ _cancel_check: ContextVar[Callable[[], None] | None] = ContextVar(
 
 
 @contextmanager
-def cancellable_commands(check: Callable[[], None]) -> Iterator[None]:
+def cancellable_commands(check: Callable[[], None]) -> Generator[None]:
     """Check cancellation while Pandoc or FFmpeg runs."""
     token = _cancel_check.set(check)
     try:

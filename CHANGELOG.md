@@ -2,6 +2,16 @@
 
 Version numbers follow the [versioning policy](README.md#versioning).
 
+## Unreleased
+
+### Changed
+
+- Update `ptts` to 0.8.1. The model tests pass with the real Phonon model.
+- Update the locked dependencies, including Typer 0.29, Rich 15, and FastMCP 4.2.
+- Typer now rejects `--duration-delta nan` while it parses the options. The exit code is 2.
+- Update the CI actions: `actions/checkout` v7, `astral-sh/setup-uv` v10, and `codecov/codecov-action` v7.
+- Add Dependabot for GitHub Actions and `uv` dependencies.
+
 ## 0.4.0 - 2026-10-27
 
 ### Breaking changes
