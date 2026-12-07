@@ -301,7 +301,6 @@ def test_rejected_options_precede_synthesis(conversion, monkeypatch, arguments):
         (["--voice", ""], "The voice name or voice ID must not be empty."),
         (["--device", "auto"], "Device must be cpu, mps, or cuda."),
         (["--language", "it"], "Unsupported language 'it'"),
-        (["--duration-delta", "nan"], "Duration delta must be from -0.3"),
     ],
 )
 def test_option_errors_explain_the_fix(conversion, arguments, message):
@@ -310,6 +309,16 @@ def test_option_errors_explain_the_fix(conversion, arguments, message):
     result = runner.invoke(app, ["convert", str(source), "-y", *arguments])
     assert result.exit_code == 1
     assert message in plain(result.output)
+
+
+def test_nan_duration_delta_is_rejected_by_the_parser(conversion):
+    """Typer rejects a NaN rate before the service runs."""
+    service, source = conversion
+    result = runner.invoke(
+        app, ["convert", str(source), "-y", "--duration-delta", "nan"]
+    )
+    assert result.exit_code == 2
+    assert "Invalid value for '--duration-delta'" in plain(result.output)
 
 
 @pytest.mark.parametrize(

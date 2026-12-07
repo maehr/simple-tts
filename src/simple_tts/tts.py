@@ -11,7 +11,7 @@ Example:
 import functools
 import math
 import os
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Generator, Iterator
 from contextlib import contextmanager
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -176,7 +176,7 @@ def _frames(stream: "AudioStream") -> Iterator[np.ndarray]:
 @contextmanager
 def stream_speech(
     model: "TTS", text: str, *, voice: str
-) -> Iterator[Iterator[np.ndarray]]:
+) -> Generator[Iterator[np.ndarray]]:
     """Stream one text chunk as mono float32 frames.
 
     Leaving the block closes the stream and stops generation, also after an

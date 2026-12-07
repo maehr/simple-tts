@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
 from pathlib import Path
@@ -63,7 +63,7 @@ def create_server(workspace: Path, *, manager: JobManager | None = None) -> Fast
     jobs = manager or JobManager(workspace)
 
     @asynccontextmanager
-    async def lifespan(server: FastMCP) -> AsyncIterator[None]:
+    async def lifespan(server: FastMCP) -> AsyncGenerator[None]:
         try:
             yield
         finally:
