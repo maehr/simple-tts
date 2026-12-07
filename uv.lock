@@ -881,21 +881,21 @@ wheels = [
 
 [[package]]
 name = "ptts"
-version = "0.4.2"
+version = "0.8.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/95/d9/95e638cb5dbdf06154466ec99f5a7c07ef4034af0443706fdce0feeb0db8/ptts-0.4.2.tar.gz", hash = "sha256:3e8094a733db45917a70ec781c08e818b660cd19c554e3ee6597cd31df87787d", size = 291252, upload-time = "2026-10-25T19:28:32.132Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/f0/434310c091edca78c80c6733ba9554378a3acacba77a646051156f0c06c4/ptts-0.8.1.tar.gz", hash = "sha256:bee547bbaa50bb248bbe2295245bf413d027fd81060b48acd543f20684cb4d23", size = 451317, upload-time = "2026-12-04T08:52:06.376Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/33/97319a6c4bbef83a6fff8bc1437f90269d0db939531a6b0290224b4925d8/ptts-0.4.2-cp39-abi3-macosx_10_12_x86_64.whl", hash = "sha256:c1147dfc547a7357ea557ff5ee269bd7a9227ee449cd61efa8429af9ada66eea", size = 6889513, upload-time = "2026-10-25T19:28:19.739Z" },
-    { url = "https://files.pythonhosted.org/packages/99/02/ea27b55f962f773a52700b699a3e423bc593425227b815634d9369e03ccd/ptts-0.4.2-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:7a7ecdf1d86b39b0694e6d1acb60065aa3bbfde3dc8361a7b00d3543c305b1bd", size = 6819209, upload-time = "2026-10-25T19:28:21.526Z" },
-    { url = "https://files.pythonhosted.org/packages/b6/53/8ea2d07be040cf4779f7d3e9d1a4526690eabef8e01fff7fe76d440fb1f6/ptts-0.4.2-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:fb223e3e8c514b77c62cb5cc1ce43e1d062c1d0d3dcd88001efde37e4231f185", size = 6791374, upload-time = "2026-10-25T19:28:22.852Z" },
-    { url = "https://files.pythonhosted.org/packages/3f/b8/cd23a8535e0802951548ff2992672c835914d01829b18f34c88b3e6b0ec0/ptts-0.4.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:bd991d58d19dbd864119df72023e279b7ec2676b852f53006a63578b3f208870", size = 7457318, upload-time = "2026-10-25T19:28:24.531Z" },
-    { url = "https://files.pythonhosted.org/packages/a0/eb/a9ab1966fb4a7a00d66e38dfb851592c0ffbcf46b763155e3579cfc1faa8/ptts-0.4.2-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:f042b8a7c2aac12767c55087cd744d1c39e60eb4d46bac286fd54c49286e3b83", size = 6973914, upload-time = "2026-10-25T19:28:26.062Z" },
-    { url = "https://files.pythonhosted.org/packages/05/2d/a905fb29bb170c536c758ad872c0ac313e11d541f429919f08e3fb404121/ptts-0.4.2-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:4859b9bfdbf9e936fd02c590b24ee6eb141d325c9e972741b7daddd644393524", size = 7489688, upload-time = "2026-10-25T19:28:27.601Z" },
-    { url = "https://files.pythonhosted.org/packages/3e/7d/3f9aab9f385d991b147e6de7ee16661c77c2542dc64af1d194bb10bc2d3a/ptts-0.4.2-cp39-abi3-win_amd64.whl", hash = "sha256:441b16ab9c2907973dc97d05965d984b74bf66cea9c412b9fdab0972727db6fb", size = 6825005, upload-time = "2026-10-25T19:28:29.376Z" },
-    { url = "https://files.pythonhosted.org/packages/29/42/893086d77e917436f50b1aa2a092695b7119f23d6cc832c40dd609bcede9/ptts-0.4.2-cp39-abi3-win_arm64.whl", hash = "sha256:120d87acdfe082cb5571a89df34c2a852a30305e3887b30eefc12a5d4b9628b4", size = 6559395, upload-time = "2026-10-25T19:28:30.891Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/79/5181a03f5f524ffade3da33003c4d13738628e47de313549efc477a08c97/ptts-0.8.1-cp39-abi3-macosx_10_12_x86_64.whl", hash = "sha256:034a4e4b1393a4bb30ec78f271d7c13221b133ca34b68ae2973a3ca66bb24365", size = 8344937, upload-time = "2026-12-04T08:51:53.894Z" },
+    { url = "https://files.pythonhosted.org/packages/09/b6/9de69a9f5745fb0c1aa75f1987e85bc1c3859ebe436895528322343b5106/ptts-0.8.1-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:32a76e30d23bd32942a2205817c578854182647761455e5b8cfae11f42382f9f", size = 8082282, upload-time = "2026-12-04T08:51:55.339Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/41/f1040b74223814b09f16c7a925aa6953cfd2f1a3720cd0fc1d63944f5903/ptts-0.8.1-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:918fb7236199a072896a60bd132ba123f1de405917cfdeec9db28a463391996b", size = 8121981, upload-time = "2026-12-04T08:51:57.149Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/47/acddf47a1afb389b80d4cc814d1993faf67106ccbd3925d3de98534bd38d/ptts-0.8.1-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c333fd1648319fe1319097b640d803a27bd9df355e43f4e1b12e9116fb9b9b76", size = 9028974, upload-time = "2026-12-04T08:51:58.7Z" },
+    { url = "https://files.pythonhosted.org/packages/0f/47/d122d6a08d2ffaddbdc2de29fcf8a5fc0c3f717b25f3dc278a862b677e14/ptts-0.8.1-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:26aa3f82b6b5b03a7f9eb2bdf9ad7f58c05766367fde9b28e87102a87a7067d0", size = 8299494, upload-time = "2026-12-04T08:52:00.435Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/ab/2c3720401830eae656f658222ec7a8fde4bf23bb7cbaf5f531f6baa0a03a/ptts-0.8.1-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:0dbfda274fd280565a53d9b9d2892be825eab4025d06faca566011450b661e07", size = 9059437, upload-time = "2026-12-04T08:52:01.733Z" },
+    { url = "https://files.pythonhosted.org/packages/59/a2/196f0233ed8c3bf2f164024cd1d2b772a6312124fa387116249af4b54c6f/ptts-0.8.1-cp39-abi3-win_amd64.whl", hash = "sha256:9795af01214ab0a2fa068547d3d3b13544ebcd01c321a645379fc50793135ef4", size = 8417838, upload-time = "2026-12-04T08:52:03.489Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/65/8f992ac53ffd658d11e8eabc2d27abc65ff6a9d9dd76eb2e2f245083873a/ptts-0.8.1-cp39-abi3-win_arm64.whl", hash = "sha256:1447849a29897432be8c6f3e87ad7cf6922f3d73507fd129d990573e3f23f1ef", size = 7893078, upload-time = "2026-12-04T08:52:05.026Z" },
 ]
 
 [[package]]
@@ -1397,7 +1397,7 @@ dev = [
 requires-dist = [
     { name = "fastmcp", marker = "extra == 'mcp'", specifier = ">=4.1.3,<5" },
     { name = "numpy", specifier = ">=1.24.0" },
-    { name = "ptts", specifier = "==0.4.2" },
+    { name = "ptts", specifier = "==0.8.1" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=7.0.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=4.0.0" },
     { name = "rich", specifier = ">=13.0.0" },
