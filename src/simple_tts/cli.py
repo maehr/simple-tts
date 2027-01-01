@@ -192,8 +192,8 @@ def convert(
         typer.Option(
             "--duration-delta",
             help="Speaking rate. Negative values speak faster, positive slower.",
-            min=DURATION_DELTA_RANGE[0],
-            max=DURATION_DELTA_RANGE[1],
+            ge=DURATION_DELTA_RANGE[0],
+            le=DURATION_DELTA_RANGE[1],
         ),
     ] = 0.0,
     format_type: Annotated[
@@ -210,8 +210,8 @@ def convert(
         typer.Option(
             "--chapter-level",
             help="Heading level that starts each chapter.",
-            min=1,
-            max=6,
+            ge=1,
+            le=6,
         ),
     ] = 1,
     device: Annotated[
